@@ -1,0 +1,22 @@
+[
+  {
+    "question": "How do I cancel my Netflix subscription?",
+    "answer": "You can cancel your Netflix membership anytime under Account > Cancel Membership. You’ll still have access until the end of the current billing period."
+  },
+  {
+    "question": "How many people can watch Netflix at the same time?",
+    "answer": "It depends on your plan: Basic = 1 screen, Standard = 2 screens, Premium = 4 screens."
+  },
+  {
+    "question": "Can I download shows and movies on Netflix?",
+    "answer": "Yes, many titles support downloads. Use the Netflix mobile app and click the download icon on available titles."
+  },
+  {
+    "question": "Why is my Netflix password not working?",
+    "answer": "Ensure Caps Lock is off. If you still can’t log in, reset your password using the “Forgot password” link on login page."
+  },
+  {
+    "question": "What devices support Netflix?",
+    "answer": "Netflix works on TVs, smartphones, tablets, computers, consoles—as long as there’s a Netflix app or browser."
+  }
+]
